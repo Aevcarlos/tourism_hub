@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="./css/index.css">
+    <title>NZ Tourism Hub</title>
+</head>
+<body>
+    <!--Header-->
+    <header>
+    <div class="container navbar">
+        <div class="logo">
+            Aotearoa Tourism Hub
+        </div>
+
+        <button class="menu-toggle" id="menu-Toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-link" id="nav-Links">
+            <li><a href="./index.html">Discover</a></li>
+            <li><a href="">Insights</a></li>
+            <li><a href="">Events</a></li>
+            <li><a href="">Stories</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+    </div>
+    </header>
+
+    <!--Hero SECTION-->
+    <section class="hero">
+        <!--slide 1-->
+        <div 
+        class="slide active" 
+        style="background-image: url(./img/slide1.jpeg);">
+        <div class="overlay"></div>
+        </div>
+
+        <!--slide 2-->
+        <div 
+        class="slide" 
+        style="background-image: url(./img/slide2.jpeg);">
+        <div class="overlay"></div>
+        </div>
+
+        <div 
+        class="slide" 
+        style="background-image: url(./img/slide3.jpeg);">
+        <div class="overlay"></div>
+        </div>
+
+        <!--Hero Content-->
+        <div class="container hero-content">
+            <h1 id="heroTitle">Welocme to Aotearoa's Tourism Showcase</h1>
+            <p id="heroText">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, delectus?</p>
+
+            <div class="hero-buttons">
+                <a href="" id="Discover" class="btn btn-primary">Explore More</a>
+                <a href="" id="Insights" class="btn btn-secondary">View Insights</a>
+
+            </div>
+        </div>
+
+        <!--Arrows-->
+        <div class="slider-arrows">
+            <button class="arrow prev" id="prevSlide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <button class="arrow next" id="nextSlide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+        <!--DOT-->
+        <div class="slider-controls">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+
+
+    </section>
+
+    <!--DISCOVER SECTION-->
+    <section class="discover">
+        <div class="container">
+            <h2 class="section-title">Discover New Zealand Experiences</h2>
+            <p class="section-text">
+                This Section is inspired by a destination marketing homepage.
+            </p>
+            <div class="grid-3">
+                <div class="card">
+                    <img src="./img/mountains.jpeg" alt="mountains">
+                    <div class="card-content">
+                        <h3>Nature and Landscapes</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem, animi.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./img/adventure.jpeg" alt="adventure">
+                    <div class="card-content">
+                        <h3>Nature and Landscapes</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem, animi.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./img/culture.jpeg" alt="culture">
+                    <div class="card-content">
+                        <h3>Nature and Landscapes</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rem, animi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--FOOTER SECTION-->
+    <footer>
+        <div class="container">
+            <!--copyright-->
+            <p>&copy; 2026 Aotearoa Tourism Hub</p>
+        </div>
+    </footer>
+
+    <!--Scroll to top button-->
+    <button id="scrollTopBtn" class="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+
+    <script src="./js/index.js"></script>
+
+</body>
+</html>
